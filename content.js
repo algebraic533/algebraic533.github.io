@@ -40,6 +40,22 @@ window.SITE_CONTENT = {
   ],
   "papers": [
     {
+      "title": "Maximum index of unbalanced signed graphs without a positive odd cycle",
+      "authors": "L. Ma, L. Xie & X. Liu",
+      "venue": "Preprint",
+      "year": "2026",
+      "status": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doiUrl": "https://arxiv.org/abs/2610.15383",
+      "pdfUrl": "",
+      "codeUrl": "",
+      "projectUrl": "",
+      "abstract": "Let $\\mathcal{C}_{r}^+$ be the set of all balanced signed graphs with underlying graphs $C_r$. A signed graph is called $\\mathcal{C}_{r}^+$-free if it contains no subgraph isomorphic to any member of $\\mathcal{C}_{r}^+$. In this paper, we characterize the extremal graphs that achieve the maximum index among all $\\mathcal{C}_{2k+1}^+$-free unbalanced signed graphs of order $n$ when $k\\ge 2$ and $n\\ge 187k$.",
+      "bibtex": ""
+    },
+    {
       "title": "Turán-type extremal problems for unbalanced signed graphs",
       "authors": "L. Xie, K. Zhu & X. Liu",
       "venue": "Preprint",
