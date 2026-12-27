@@ -175,7 +175,8 @@
       .filter((url) => /^https?:\/\//i.test(url));
     const bio = String(data.profile.bio || "").toLowerCase();
     const knownTopics = [
-      ["Algebraic graph theory", "algebraic graph theory"],
+      ["Coding theory", "coding theory"],
+      ["Graph theory", "graph theory"],
       ["Spectral Turán numbers", "spectral turán numbers"],
       ["Turán numbers", "turán numbers"],
       ["Combinatorics", "combinatorics"],
