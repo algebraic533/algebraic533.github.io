@@ -24,14 +24,21 @@ window.SITE_CONTENT = {
   },
   "education": [
     {
-      "period": "2024 — Present",
+      "period": "2027.09 — Present",
+      "degree": "Ph.D. in Cyberspace Security",
+      "institution": "Nankai University",
+      "location": "Tianjin, China",
+      "description": "Research focus: Coding Theory and Graph Theory"
+    },
+    {
+      "period": "2024.09 — 2027.04",
       "degree": "M.Sc. in Mathematics",
       "institution": "Northwestern Polytechnical University",
       "location": "Xi'an, China",
       "description": "Research focus: Algebraic Graph Theory"
     },
     {
-      "period": "2019 — 2023",
+      "period": "2019.09 — 2023.06",
       "degree": "B.Sc. in Information and Computing Science",
       "institution": "Hunan University of Technology",
       "location": "Zhuzhou, China",
